@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10142d">
+<title>Quick Vella Groups | Get Websites. Think Creative.</title>
+<style>
+:root{--navy:#10142d;--blue:#263b78;--gold:#d8b66a;--brown:#79583f;--purple:#6b4a9b;--cream:#f5f1e9;--muted:#b9bfd4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--navy);color:#fff;font-family:Arial,Helvetica,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,90%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:rgba(16,20,45,.96);backdrop-filter:blur(12px);border-bottom:1px solid #ffffff20}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:900;letter-spacing:1.2px;font-size:17px}.brand span{color:var(--gold)}.links{display:flex;gap:24px;color:#dce0ef;font-size:14px}.links a:hover{color:var(--gold)}.menu{display:none;background:none;border:1px solid #ffffff55;color:white;border-radius:10px;padding:8px 12px}
+.hero{padding:88px 0 76px;background:radial-gradient(ellipse at 85% 15%,#6b4a9b66,transparent 36%),radial-gradient(ellipse at 15% 85%,#263b7866,transparent 42%),var(--navy)}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:45px}.eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:800}
+h1{font-size:clamp(43px,7vw,76px);line-height:1.04;margin:18px 0 20px;letter-spacing:-2px}h1 span{color:var(--gold)}.lead{font-size:18px;color:var(--muted);max-width:590px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-block;padding:13px 21px;border-radius:12px;font-weight:800;font-size:14px;transition:.2s}.primary{background:var(--gold);color:#17182a}.secondary{border:1px solid #ffffff55;color:white}.btn:hover{transform:translateY(-2px)}
+.art{min-height:330px;border:1px solid #ffffff25;border-radius:28px;background:linear-gradient(145deg,#263b78,#392d64 55%,#79583f);padding:28px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}.orb{position:absolute;width:230px;height:230px;border-radius:50%;background:#d8b66a22;right:-40px;top:-50px}
+.mock{position:relative;width:100%;max-width:330px;border:1px solid #ffffff40;background:#11162fee;border-radius:20px;padding:25px;box-shadow:0 25px 60px #0006}.mini{font-size:11px;color:var(--gold);letter-spacing:2px}.mock strong{display:block;font-size:29px;line-height:1.1;margin:12px 0}.mock p{color:#c5c9d9;font-size:13px}.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.chip{font-size:11px;border:1px solid #ffffff30;padding:6px 9px;border-radius:30px;color:#eee}
+section{padding:76px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 38px}.section-head h2{font-size:clamp(30px,4vw,43px);margin:8px 0}.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}.card{border:1px solid #ffffff20;border-radius:22px;padding:30px;background:linear-gradient(145deg,#ffffff10,#ffffff04)}.icon{width:52px;height:52px;border-radius:15px;display:grid;place-items:center;font-size:25px;background:#d8b66a22}.card h3{font-size:25px;margin:18px 0 8px}.card p{color:var(--muted);margin:0 0 18px}.card ul{padding-left:18px;color:#e4e6ef}.card li{margin:7px 0}.text-link{color:var(--gold);font-weight:800;font-size:14px}.project{margin-top:24px;border:1px solid #ffffff25;border-radius:22px;padding:25px;background:linear-gradient(120deg,#1b254d,#30244f);display:flex;align-items:center;justify-content:space-between;gap:22px}.project small{color:var(--gold);font-weight:800;letter-spacing:2px;text-transform:uppercase}.project h3{font-size:23px;margin:7px 0}.project p{color:var(--muted);margin:0}.shop-cta{text-align:center;margin-top:30px}.shop-cta p{color:#625e59;margin:0 0 14px}
+.products{background:var(--cream);color:#17182a}.products .section-head p{color:#625e59}.products .eyebrow{color:var(--brown)}.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.product{background:white;border-radius:18px;overflow:hidden;box-shadow:0 12px 30px #211b1712}.product-art{height:155px;display:grid;place-items:center;font-size:48px;background:linear-gradient(135deg,#d9e7ff,#eee0ff)}.product:nth-child(2) .product-art{background:linear-gradient(135deg,#f8e6bd,#e9d7cb)}.product:nth-child(3) .product-art{background:linear-gradient(135deg,#c9e9df,#d9e7ff)}.product-body{padding:20px}.product h3{margin:0 0 7px}.product p{color:#696b75;font-size:14px;margin:0 0 14px}.tag{font-size:11px;color:#5b4a85;background:#eee8fa;padding:5px 9px;border-radius:20px;font-weight:800}
+.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px;align-items:center}.about-panel{border-radius:22px;padding:30px;background:linear-gradient(145deg,#263b78,#6b4a9b)}.about-panel strong{font-size:34px;line-height:1.1;display:block}.about-copy p{color:var(--muted)}.values{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.values span{border:1px solid #ffffff28;border-radius:30px;padding:8px 12px;font-size:12px}
+.contact{background:linear-gradient(120deg,#263b78,#392d64)}.contact-box{display:flex;justify-content:space-between;align-items:center;gap:24px}.contact h2{font-size:36px;margin:0 0 8px}.contact p{margin:0;color:#e0e2ee}
+footer{padding:25px 0;color:#aeb4ca;font-size:13px;border-top:1px solid #ffffff18}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:760px){.links{display:none;position:absolute;top:76px;left:0;right:0;padding:18px 5%;background:#10142d;flex-direction:column;gap:15px;border-bottom:1px solid #ffffff22}.links.open{display:flex}.menu{display:block}.hero{padding:62px 0 55px}.hero-grid,.about-grid{grid-template-columns:1fr}.art{min-height:280px}.cards{grid-template-columns:1fr}.product-grid{grid-template-columns:1fr}.contact-box{align-items:flex-start;flex-direction:column}section{padding:58px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home">QUICK <span>VELLA</span> GROUPS</a>
+<button class="menu" onclick="document.querySelector('.links').classList.toggle('open')" aria-label="Toggle menu">Menu ☰</button>
+<div class="links"><a href="#home">Home</a><a href="#services">Our Businesses</a><a href="#products">Digital Products</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+</nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><div class="eyebrow">One group. Many creative possibilities.</div><h1>Ideas into <span>digital</span> experiences.</h1><p class="lead">Welcome to Quick Vella Groups — bringing together website design services and creative digital products under one roof.</p><div class="actions"><a class="btn primary" href="#services">Explore Our Businesses</a><a class="btn secondary" href="#contact">Get in Touch</a></div></div>
+<div class="art"><div class="orb"></div><div class="mock"><div class="mini">WELCOME TO</div><strong>QUICK VELLA<br>GROUPS</strong><p>Websites that work. Digital products that inspire.</p><div class="chips"><span class="chip">Web Design</span><span class="chip">Creative Products</span><span class="chip">Digital Ideas</span></div></div></div>
+</div></section>
+<section id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">What we do</div><h2>Two creative brands. One group.</h2><p>Explore the services and products that make up Quick Vella Groups.</p></div>
+<div class="cards">
+<article class="card"><div class="icon">💻</div><h3>QuickWebs</h3><p>Modern, attractive websites for businesses, creators and growing ideas.</p><ul><li>Business and portfolio websites</li><li>Clean, mobile-friendly layouts</li><li>Creative design for your brand</li></ul><a class="text-link" href="#rmwh-project">Explore website services →</a></article>
+<article class="card"><div class="icon">🎨</div><h3>Colorvella</h3><p>Fun and creative digital downloads made to bring ideas to life.</p><ul><li>Kids' coloring books</li><li>Printable planners and activity pages</li><li>Instant digital PDF products</li></ul><a class="text-link" href="#products">Explore digital products →</a></article>
+</div>
+<div class="project" id="rmwh-project"><div><small>Live website example</small><h3>RWMH Project Website</h3><p>A published website project created as an example of our web design work.</p></div><a class="btn primary" href="https://rmwh-project.web.app" target="_blank" rel="noopener noreferrer">Visit Live Website ↗</a></div>
+</div></section>
+<section class="products" id="products"><div class="wrap"><div class="section-head"><div class="eyebrow">From Colorvella</div><h2>Creative downloads for every day</h2><p>A preview of the digital products in our collection.</p></div>
+<div class="product-grid">
+<article class="product"><div class="product-art">🦖</div><div class="product-body"><span class="tag">COLORING BOOK</span><h3>Dino Adventure</h3><p>A prehistoric coloring journey filled with friendly dinosaur designs.</p></div></article>
+<article class="product"><div class="product-art">🌷</div><div class="product-body"><span class="tag">COLORING BOOK</span><h3>Magical Garden Friends</h3><p>Sweet garden-inspired illustrations for creative coloring time.</p></div></article>
+<article class="product"><div class="product-art">🌊</div><div class="product-body"><span class="tag">COLORING BOOK</span><h3>Ocean Friends</h3><p>Meet adorable sea creatures in an underwater coloring adventure.</p></div></article>
+</div>
+<div class="shop-cta"><p>Want to explore all Colorvella digital books and downloads?</p><a class="btn primary" href="https://payhip.com/Colorvella" target="_blank" rel="noopener noreferrer">Visit Colorvella Digital Shop ↗</a></div>
+</div></section>
+<section id="about"><div class="wrap about-grid"><div class="about-panel"><div class="eyebrow">Our vision</div><strong>Make digital creativity accessible.</strong><p>Good ideas deserve a thoughtful digital home.</p></div><div class="about-copy"><div class="eyebrow">About Quick Vella Groups</div><h2>Creativity meets technology.</h2><p>Quick Vella Groups is the umbrella brand connecting QuickWebs website services with Colorvella digital products. Our goal is to make it easier for people to build an online presence and discover useful, enjoyable digital resources.</p><div class="values"><span>✦ Creative thinking</span><span>✦ Simple experiences</span><span>✦ Digital-first ideas</span></div></div></div></section>
+<section class="contact" id="contact"><div class="wrap contact-box"><div><div class="eyebrow">Let's connect</div><h2>Have an idea in mind?</h2><p>Tell us what you want to create. We'd love to hear about it.</p></div><a class="btn primary" href="mailto:hello@quickvellagroups.com?subject=Quick%20Vella%20Groups%20Enquiry">Contact Us</a></div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 Quick Vella Groups. Demo website.</span><span>Get Websites. Think Creative. Buy Digital Products.</span></div></footer>
+</body></html>
